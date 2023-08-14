@@ -1,5 +1,3 @@
-## LEAP (La Trobe Energy AI Platform)
-
 **Project Lead: Daswin De Silva ([d.desilva@latrobe.edu.au](d.desilva@latrobe.edu.au))**
 
 **Technical Architect: Nishan Mills ([n.mills@latrobe.edu.au](n.mills@latrobe.edu.au))**
