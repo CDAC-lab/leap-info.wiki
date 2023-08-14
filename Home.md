@@ -1,4 +1,4 @@
-## LEAP (La Trobe Energy AI Platform)
+# LEAP (La Trobe Energy AI Platform)
 
 **Project Lead: Daswin De Silva ([d.desilva@latrobe.edu.au](d.desilva@latrobe.edu.au))**
 
