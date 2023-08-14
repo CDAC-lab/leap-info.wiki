@@ -18,7 +18,7 @@
 * LEAP is also leveraged in La Trobe’s Master of Business Analytics and Bachelor of Business Analytics degrees, by approximately 150 students to, 1) gain an awareness on the net zero program and the role of technology for sustainability, 2) learn time-series forecasting algorithms and predictive analytics techniques in a real-world, multi-campus setting, 3) develop AI libraries and analytics dashboards using cutting-edge technologies. 
 * LEAP has been an enabler of international research collaborations with Lulea University of Technology, Sweden and Aalto University, Finland. With Lulea, CDAC is working on spatiotemporal AI for energy market price dynamics, with Aalto, CDAC is working on adaptive multi-energy virtual power plants for complex of buildings.  
 
-**Technology **
+**Technology**
 * LEAP can be described by its key technological innovations, 1) all-data lakehouse, 2) data quality framework, 3) AI and automation engine, 4) multi-stakeholder analytics dashboards. 
 * The all-data lakehouse generates a single-version-of-truth, centralised repository of internal data streams on consumption, generation, utilisation, events, and external data streams of weather, climate, tariff, and energy market metrics. 
 * The data quality framework validates all data feeds to standards and formats persisted by the AI and automation engine. It also uses AI for predictive coding during dropouts, missing and erroneous sensors reads, so that the all-data lakehouse is inclusive and complete. 
